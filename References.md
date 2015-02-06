@@ -1,4 +1,4 @@
-## CFHT References ##
+## CFHT ##
 [Megacam](http://www.cfht.hawaii.edu/Science/CFHTLS-DATA/rawdata.html)
 
 ## Shape measurements ##
