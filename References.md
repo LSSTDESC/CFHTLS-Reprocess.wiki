@@ -3,6 +3,9 @@
 
 [Terapix](http://terapix.iap.fr/rubrique.php?id_rubrique=32)
 
+## Status and Validation ##
+[Dominique's presentation at DESC meeting](https://confluence.slac.stanford.edu/download/attachments/184720955/WL3-Boutigny.pptx?api=v2)
+
 ## Shape measurements ##
 [PSF calibration requirements for dark energy from cosmic shear](http://arxiv.org/abs/0711.4886)
 
