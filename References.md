@@ -1,6 +1,7 @@
 ## CFHT ##
 
-[CFHTLenS: The Canada-France-Hawaii Telescope Lensing Survey](http://arxiv.org/abs/1210.0032)  For more general CFHT information see this [website](http://www.cfhtlens.org)
+[CFHTLenS: The Canada-France-Hawaii Telescope Lensing Survey](http://arxiv.org/abs/1210.0032)  
+For more general CFHTLens information see this [website](http://www.cfhtlens.org)
 
 [Megacam](http://www.cfht.hawaii.edu/Science/CFHTLS-DATA/rawdata.html)
 
